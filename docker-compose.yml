@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: streamforge-downloader
+    ports:
+      - "80:8000"  # Binds port 80 (standard HTTP) on the host to port 8000 inside the container
+    restart: always
+    environment:
+      - ENV=production
+    volumes:
+      - ./backend/app/cookies.txt:/app/backend/app/cookies.txt
+      - ./frontend:/app/frontend

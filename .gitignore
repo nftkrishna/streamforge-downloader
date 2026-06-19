@@ -1,0 +1,23 @@
+# Python environment and cache files
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+
+# IDE and OS configurations
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Sensitive personal data (DO NOT commit cookies!)
+cookies.txt
+backend/app/cookies.txt
+backend/cookies.txt
+
+# Temporary / downloaded media
+backend/temp/
+*.mp4
+*.mp3
+*.webm
